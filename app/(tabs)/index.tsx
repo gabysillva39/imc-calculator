@@ -77,6 +77,7 @@ export default function HomeScreen() {
     </ParallaxScrollView>
   );
 }
+//SesiSenai 
 
 const styles = StyleSheet.create({
   titleContainer: {
@@ -96,3 +97,4 @@ const styles = StyleSheet.create({
     position: 'absolute',
   },
 });
+//SesiSenai
